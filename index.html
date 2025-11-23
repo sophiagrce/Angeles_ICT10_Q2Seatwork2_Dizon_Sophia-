@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>STUDENT GRADE CHECKER</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+
+    <style>
+    body {
+        font-family: 'Poppins', sans-serif;
+        background: #ffe6f2;
+        margin: 0;
+        padding: 0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+    }
+
+    .container {
+        background: #fff7cc;
+        padding: 25px 30px;
+        border-radius: 15px;
+        width: 350px;
+        text-align: center;
+    }
+
+    h1 {
+        margin-bottom: 10px;
+        color: #cc6699;
+        font-weight: 600;
+    }
+
+    input {
+        width: 100%;
+        padding: 10px;
+        margin: 8px 0;
+        border-radius: 8px;
+        border: 1px solid #ffb3d9;
+        font-size: 14px;
+        outline: none;
+    }
+
+    button {
+        width: 100%;
+        padding: 12px;
+        background: #ff99cc;
+        border: none;
+        border-radius: 8px;
+        color: white;
+        font-size: 15px;
+        margin-top: 10px;
+    }
+
+    button:hover {
+        background: #ff66b3;
+    }
+
+    #result {
+        margin-top: 15px;
+        font-weight: 500;
+        font-size: 15px;
+        color: #cc6699;
+        white-space: pre-line;
+    }
+
+    .bold {
+        font-weight: bold;
+    }
+    </style>    
+</head>
+
+<body>
+    <div class="container">
+        <h1>Student Grade Checker</h1>
+        <p>Enter your grades below:</p>
+
+        <input type="text" id="num0" placeholder="NAME">
+        <input type="number" id="numlevel" placeholder="GRADE LEVEL">
+        <input type="number" id="num1" placeholder="ENGLISH">
+        <input type="number" id="num2" placeholder="MATH">
+        <input type="number" id="num3" placeholder="SCIENCE">
+        <input type="number" id="num4" placeholder="FILIPINO">
+        <input type="number" id="num5" placeholder="PE">
+        <input type="number" id="num6" placeholder="ICT">
+
+        <button py-click="Operation">Calculate Grades</button>
+        <p id="result"></p>
+    </div>
+
+    <script type="py" src="main.py"></script>
+</body>
+</html>
